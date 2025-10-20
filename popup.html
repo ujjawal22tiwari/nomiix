@@ -1,9 +1,396 @@
-<!DOCTYPE html>
+<!DOCTYPE html >
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@theblockchaincoders</title>
-  </head>
-  <body></body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nomiix</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="card">
+    <div class="card2">
+      <div class="header">
+        <div class="header_log">
+          <img src="./assets/noma.png" alt="Nomiix Logo" class="logo" />
+        </div>
+        <div class="header_network" id="header_network">
+          <p> <img src="./assets/SVG/question.svg" alt="Network Icon" class="network_icon" />
+            <span id="selected_network">Ethereum Testnet</span>
+            <img src="./assets/SVG/arrow.svg" alt="Arrow Down Icon" class="arrow_down_icon" />
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-------------------- NETWORK START------------------->
+    <div class="network" id="network">
+      <div class="network_title">
+        <p>Network</p>
+      </div>
+
+
+      <div id="network_item" class="network_list">
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+
+          <span>Ethereum Mainnet</span>
+        </p>
+
+
+
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+
+          <span>Polygon Mainnet</span>
+        </p>
+
+
+
+
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+          <span>Base test network</span>
+        </p>
+
+
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+          <span>Polygon Mumbai</span>
+        </p>
+
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+          <span>Görli test network</span>
+        </p>
+
+        <p class="network_item"><img src="./assets/SVG/lock.svg" alt="Polygon Icon" class="network_icon" />
+          <span>sepolia test network</span>
+        </p>
+
+      </div>
+
+      <button id="add_network" class="button3 addStyle">Add network</button>
+    </div>
+    <!-------------------- NETWORK END--------------------->
+
+    <!-------------------- HOME SCREEN START--------------------->
+
+    <div id="createAccount" class="home_screen_signup">
+
+      <img src="./assets/noma.png" alt="User Icon" class="home_screen_img" />
+      <!-- <h1 class="home_title">@nomiix</h1> -->
+      <p class="home_title"> Welcome to next generation crypto wallet exchange, them most complete dapp solution</p>
+
+      <button id="openCreate" class="button3">Create Account</button>
+      <p>Login to your account <strong class="home_title" id="loginAccount">Loing</strong></p>
+
+    </div>
+
+
+    <!-------------------- HOME SCREEN END----------------------->
+
+    <!-----------CREATE POPUP?--------------->
+
+
+
+
+    <div class="create_popUp" id="create_popUp">
+      <div class="form">
+        <p id="heading">Create Account</p>
+
+        <div id="field">
+          <div class="field">
+            <img src="./assets/SVG/lock.svg" alt="User Icon" class="input_icon" />
+            <input type="text" placeholder="Username" class="input-field" id="sign_up_name" />
+          </div>
+
+          <p class="space"></p>
+
+          <div class="field">
+            <img src="./assets/SVG/lock.svg" alt="User Icon" class="input_icon" />
+            <input type="text" id="sign_up_email" placeholder="Email" class="input-field" />
+          </div>
+          <p class="space"></p>
+
+          <div class="field">
+            <img src="./assets/SVG/lock.svg" alt="User Icon" class="input_icon" />
+            <input type="text" id="sign_up_password" placeholder="Password" class="input-field" />
+          </div>
+          <p class="space"></p>
+
+          <div class="field">
+            <img src="./assets/SVG/lock.svg" alt="User Icon" class="input_icon" />
+            <input type="text" id="sign_up_passwordConfrim" placeholder="confrim password" class="input-field" />
+          </div>
+        </div>
+
+        <div class="center" id="center">
+          <div class="loader">
+
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+            <div class="bar4"></div>
+            <div class="bar5"></div>
+            <div class="bar6"></div>
+            <div class="bar7"></div>
+            <div class="bar8"></div>
+            <div class="bar9"></div>
+            <div class="bar10"></div>
+            <div class="bar11"></div>
+            <div class="bar12"></div>
+            <div class="bar13"></div>
+
+
+          </div>
+        </div>
+
+        <div id="accountData" class="accountData">
+          <h3 id="accountInfo">Address</h3>
+          <p id="createdAddress">Address:</p>
+          <h3>Private Key</h3>
+          <p id="createdPrivatekey">Private Key:</p>
+          <p id="createdMnmonic">Mnmonic</p>
+        </div>
+
+
+        <button id="sign_up" class="button3">Sign Up</button>
+        <button id="goHomePage" class="button3 connectWallet">Sign Up</button>
+
+
+
+
+      </div>
+    </div>
+
+
+
+
+    <!-----------CREATE POPUP?--------------->
+
+    <!-------------------------- LOGINPAGE------------------------>
+    <div id="LoginUser" class="home_screen_login">
+      <img src="./assets/noma.png" class="home_screen_img">
+      <!-- <h1 class="home_title">@Nomiix</h1> -->
+      <p>Welcome back! the decentralized web awaits</p>
+      <div class="form" id="login_form">
+        <div class="field">
+          <img src="./assets/SVG/@.svg">
+          <input type="text" id="login_email" class="input-field" placeholder="email">
+        </div>
+
+        <div class="field">
+          <img src="./assets/SVG/lock.svg">
+          <input type="text" id="login_password" class="input-field" placeholder="password">
+        </div>
+      </div>
+
+      <button id="login_up" class=" button3 connectWallet">
+        Login
+      </button>
+      <p>Login to your account <strong class="home_title" id="accountCreate">Create Account</strong></p>
+    </div>
+    <!-------------------------- LOGINPAGE------------------------>
+
+    <!------------------TRANSFER COMPONENTS--------------------->
+
+    <div class="transfer_form" id="transfer_form">
+
+      <div class="form">
+        <img src="./assets/arrowleft.png" class="goBack" id="goBack">
+        <p id="heading">Transfer Funds</p>
+        <div class="field">
+          <img src="./assets/SVG/lock.svg" class="input_icon">
+          <input type="text" id="amount" class="input-field" placeholder="amount">
+        </div>
+
+        <div class="field">
+          <img src="./assets/SVG/lock.svg" class="input_icon">
+          <input type="text" id="address" class="input-field" placeholder="Transfer Address">
+        </div>
+
+
+        <div class="center" id="transfer_center">
+          <div class="loader">
+
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+            <div class="bar4"></div>
+            <div class="bar5"></div>
+            <div class="bar6"></div>
+            <div class="bar7"></div>
+            <div class="bar8"></div>
+            <div class="bar9"></div>
+            <div class="bar10"></div>
+            <div class="bar11"></div>
+            <div class="bar12"></div>
+            <div class="bar13"></div>
+
+
+          </div>
+        </div>
+        <small>
+          <a href="" id="link" target="_blank">Cheak Your Transaction</a>
+        </small>
+        <button id="transferFund" class="button3 connectWallet"> Transfer</button>
+
+      </div>
+
+    </div>
+
+    <!----------------TRANSFER COMPONENTS--------------------->
+
+
+    <!-------------------IMPORT COMPONENTS------------------------>
+
+
+    <div id="import_token" class="import_token">
+      <div class="form">
+        <img src="./assets/arrowleft.png" id="goBack_import" class="goBack">
+        <p id="heading">Import Token</p>
+        <div class="field">
+          <img src="./assets/SVG/@.svg" class="input_icon">
+          <input type="text" id="token_address" class="input-field" placeholder="Token Address">
+        </div>
+
+        <div class="field">
+          <img src="./assets/SVG/@.svg" class="input_icon">
+          <input type="text" id="token_name" class="input-field" placeholder="Token Name">
+        </div>
+
+
+
+        <div class="field">
+          <img src="./assets/SVG/@.svg" class="input_icon">
+          <input type="text" id="token_symbol" class="input-field" placeholder="Token Symbol">
+
+        </div>
+
+        <button id="add_new_token" class="button3 connectWallet">Import</button>
+
+
+
+        <div class="import_account" id="import_account">
+          <div class="form">
+            <img id="close_import_account" class="goBack" src="./assets/arrowleft.png">
+            <p id="heading">Import Account</p>
+            <div class="field">
+              <img src="./assets/SVG/question.svg" class="input_icon">
+              <textarea type="text" class="input-field" placeholder="private_key" id="add_account_private_key" name=""
+                cols="30" rows="5">
+            </textarea>
+            </div>
+
+            <button id="add_New_Account" class="button3 connectWallet">
+              import
+            </button>
+
+            <div class="accountList" id="accountList">
+
+            </div>
+
+          </div>
+        </div>
+
+
+
+
+
+
+      </div>
+    </div>
+    <!-------------------IMPORT COMPONENTS------------------------>
+
+
+
+
+    <!-------------------IMPORT  ACCOUNT------------------------>
+
+    <div class="home" id="home">
+      <div class="home_header">
+        <div>
+          <p id="userAddress">connectiong...</p>
+        </div>
+        <div>
+          <p>Active...</p>
+        </div>
+      </div>
+      <img src="./assets/noma.png" class="home_header_img">
+      <h1 id="accountBlance" style="color: #00ff75;">0.00 MATIC</h1>
+
+
+      <div class="home_features">
+        <div class="home_features_item">
+          <img src="./assets/buy.png" class="home_features_img">
+          <p class="text"> Buy</p>
+        </div>
+
+        <div class="home_features_item" id="open_Transfer">
+          <img src="./assets/send.png" class="home_features_img">
+          <p class="text">send</p>
+        </div>
+
+
+        <div class="home_features_item" id="openAccountImport">
+          <img src="./assets/user.png" class="home_features_img">
+          <p class="text">Account</p>
+        </div>
+
+
+        <div class="home_features_item" id="open_Import">
+          <img src="./assets/import.png" class="home_features_img">
+          <p class="text">import</p>
+        </div>
+
+      </div>
+
+
+      <div class="home_tabs">
+        <div class="open_assets" id="open_assets">Assets</div>
+        <div class="logout">logout</div>
+        <div class="open_activity" id="open_activity">Activity</div>
+      </div>
+
+      <div class="assets" id="assets"></div>
+
+      <div class="activity" id="activity">
+        <div class="assets_item">
+          <img src="./assets/noma.png" class="assets_item_img">
+          <span> ERC98b09876...</span>
+          <span>0.045 MATIC</span>
+        </div>
+
+
+        <div class="assets_item">
+          <img src="./assets/noma.png" class="assets_item_img">
+          <span> ERC98b09876...</span>
+          <span>0.045 MATIC</span>
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+
+
+
+
+    <!-------------------IMPORT  ACCOUNT------------------------>
+
+
+
+
+
+
+  </div>
+  </div>
+  <!-- 
+
+  <script src="https://cdn.ethers.io./lib/ethers-5.2.umd.min.js" type="application/javascript"></script> -->
+
+
+  <script src="popup.js"></script>
+</body>
+
 </html>
